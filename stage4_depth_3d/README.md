@@ -13,7 +13,7 @@ Depth from stereo and single-camera networks, 3D point clouds, object distances,
 | 4.7 | Local occupancy grid | `src/run_4_7.py` | `reports/4_7.md` |
 | - | Improvement pass | | `reports/5_improvements.md` |
 
-Not done yet: 4.2 motion-based triangulation, a pretrained 3D detector for 4.5, and running 4.6 on real cone detections.
+Not done yet: 4.2 motion-based triangulation, a pretrained 3D detector for 4.5, and running 4.6 on real cone detections. Reports in plain language: `reports/README.md`. Guide to the pictures and tables: `outputs/README.md`.
 
 ## Setup
 Python 3.13 on Windows was used. Datasets, weights and RAFT-Stereo are **not** in this repository.
