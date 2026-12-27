@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets, model weights and third-party code: large, and not ours (see README for how to get them)
+data/
+models/
+third_party/
+*.zip
+
+# Team's internal documents and personal notes
+*.pdf
+STUDY_MATERIAL.md
+.obsidian/
+
+# Large generated files (rerunning the scripts recreates them)
+*.ply
+*.npz
+*.npy
+outputs/**/run_log*.txt
+
+# Editor / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

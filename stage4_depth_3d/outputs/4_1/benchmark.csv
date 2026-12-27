@@ -1,0 +1,9 @@
+dataset,method,coverage_%,epe_px,d1_%,d1_all_%,depth_mae_m,abs_rel,mae_0-10m,mae_10-30m,mae_30-80m,runtime_ms,d1_common_%
+KITTI (200 pairs),StereoBM,37.257,1.098,3.888,64.132,1.861,0.072,0.321,1.211,5.747,14.841,3.226
+KITTI (200 pairs),StereoSGBM,83.949,1.099,4.425,19.541,1.522,0.082,0.594,1.246,6.226,37.862,3.102
+KITTI (200 pairs),SGBM tuned (conservative),93.303,1.273,5.063,11.195,1.588,0.08,0.397,1.363,6.916,44.887,2.996
+KITTI (200 pairs),SGBM tuned (dense),97.492,1.734,6.884,9.146,1.868,0.109,0.703,1.639,7.191,40.598,2.926
+Middlebury Bicycle1,StereoBM,43.747,4.597,13.115,61.991,0.063,0.016,0.063,nan,nan,216.995,11.235
+Middlebury Bicycle1,StereoSGBM,57.83,11.045,24.021,56.061,0.161,0.042,0.161,nan,nan,702.598,12.001
+Middlebury Bicycle1,SGBM tuned (conservative),69.332,10.585,23.845,47.201,0.153,0.04,0.153,nan,nan,790.284,11.656
+Middlebury Bicycle1,SGBM tuned (dense),84.365,16.805,33.806,44.155,0.25,0.065,0.25,nan,nan,733.807,11.703

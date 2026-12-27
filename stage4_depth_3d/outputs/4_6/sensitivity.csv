@@ -1,0 +1,69 @@
+setting,value,method,success_%,err_0-20m_mean,err_0-20m_p90,lookahead_median_m
+noise scale (x nominal),0.5,stereo,87.3,0.111,0.243,18.1
+noise scale (x nominal),0.5,ground contact,88.0,0.129,0.302,17.9
+noise scale (x nominal),0.5,fused,87.3,0.123,0.278,18.0
+noise scale (x nominal),0.5,perfect cones,89.3,0.15,0.29,45.8
+noise scale (x nominal),1.0,stereo,87.7,0.143,0.296,17.9
+noise scale (x nominal),1.0,ground contact,86.3,0.158,0.376,17.8
+noise scale (x nominal),1.0,fused,87.7,0.145,0.339,17.9
+noise scale (x nominal),1.0,perfect cones,89.0,0.15,0.29,45.8
+noise scale (x nominal),2.0,stereo,80.7,0.173,0.356,17.7
+noise scale (x nominal),2.0,ground contact,83.0,0.214,0.495,17.6
+noise scale (x nominal),2.0,fused,86.7,0.202,0.457,17.6
+noise scale (x nominal),2.0,perfect cones,89.0,0.15,0.289,45.8
+noise scale (x nominal),3.0,stereo,76.3,0.23,0.489,17.1
+noise scale (x nominal),3.0,ground contact,78.0,0.243,0.565,17.1
+noise scale (x nominal),3.0,fused,82.0,0.238,0.52,16.9
+noise scale (x nominal),3.0,perfect cones,89.0,0.148,0.287,45.8
+noise scale (x nominal),4.0,stereo,74.7,0.247,0.495,16.2
+noise scale (x nominal),4.0,ground contact,73.0,0.294,0.723,16.6
+noise scale (x nominal),4.0,fused,80.3,0.255,0.592,16.3
+noise scale (x nominal),4.0,perfect cones,89.7,0.142,0.279,45.6
+distance where half the cones are found (m),12,stereo,18.0,0.098,0.225,13.3
+distance where half the cones are found (m),12,ground contact,18.7,0.138,0.321,13.6
+distance where half the cones are found (m),12,fused,19.7,0.108,0.252,13.5
+distance where half the cones are found (m),12,perfect cones,89.0,0.15,0.29,45.8
+distance where half the cones are found (m),17,stereo,56.3,0.168,0.412,14.8
+distance where half the cones are found (m),17,ground contact,58.3,0.175,0.423,15.2
+distance where half the cones are found (m),17,fused,58.7,0.166,0.394,15.0
+distance where half the cones are found (m),17,perfect cones,89.0,0.15,0.29,45.8
+distance where half the cones are found (m),22,stereo,87.7,0.143,0.296,17.9
+distance where half the cones are found (m),22,ground contact,86.3,0.158,0.376,17.8
+distance where half the cones are found (m),22,fused,87.7,0.145,0.339,17.9
+distance where half the cones are found (m),22,perfect cones,89.0,0.15,0.29,45.8
+distance where half the cones are found (m),30,stereo,93.3,0.127,0.264,23.2
+distance where half the cones are found (m),30,ground contact,92.7,0.148,0.32,23.8
+distance where half the cones are found (m),30,fused,93.3,0.129,0.275,23.9
+distance where half the cones are found (m),30,perfect cones,89.0,0.15,0.29,45.8
+wrong-colour rate,0.0,stereo,89.3,0.138,0.29,18.0
+wrong-colour rate,0.0,ground contact,89.0,0.152,0.358,18.0
+wrong-colour rate,0.0,fused,89.0,0.143,0.338,18.1
+wrong-colour rate,0.0,perfect cones,89.0,0.15,0.29,45.8
+wrong-colour rate,0.03,stereo,87.7,0.143,0.296,17.9
+wrong-colour rate,0.03,ground contact,86.3,0.158,0.376,17.8
+wrong-colour rate,0.03,fused,87.7,0.145,0.339,17.9
+wrong-colour rate,0.03,perfect cones,89.0,0.15,0.29,45.8
+wrong-colour rate,0.1,stereo,81.3,0.167,0.356,17.8
+wrong-colour rate,0.1,ground contact,81.0,0.185,0.407,18.0
+wrong-colour rate,0.1,fused,81.7,0.185,0.412,17.8
+wrong-colour rate,0.1,perfect cones,89.0,0.15,0.29,45.8
+wrong-colour rate,0.2,stereo,74.0,0.175,0.372,17.1
+wrong-colour rate,0.2,ground contact,74.0,0.22,0.544,17.6
+wrong-colour rate,0.2,fused,74.7,0.206,0.526,17.5
+wrong-colour rate,0.2,perfect cones,89.0,0.15,0.29,45.8
+false detections per frame,0.0,stereo,82.0,0.126,0.266,17.7
+false detections per frame,0.0,ground contact,81.3,0.144,0.359,17.4
+false detections per frame,0.0,fused,80.7,0.125,0.299,17.5
+false detections per frame,0.0,perfect cones,89.0,0.15,0.29,45.8
+false detections per frame,0.5,stereo,87.7,0.143,0.296,17.9
+false detections per frame,0.5,ground contact,86.3,0.158,0.376,17.8
+false detections per frame,0.5,fused,87.7,0.145,0.339,17.9
+false detections per frame,0.5,perfect cones,89.0,0.15,0.29,45.8
+false detections per frame,2.0,stereo,85.7,0.174,0.34,17.7
+false detections per frame,2.0,ground contact,85.0,0.199,0.475,18.2
+false detections per frame,2.0,fused,84.7,0.211,0.459,17.8
+false detections per frame,2.0,perfect cones,89.0,0.15,0.29,45.8
+false detections per frame,5.0,stereo,87.7,0.318,0.622,17.9
+false detections per frame,5.0,ground contact,88.0,0.294,0.553,17.8
+false detections per frame,5.0,fused,88.3,0.261,0.52,17.7
+false detections per frame,5.0,perfect cones,89.0,0.15,0.29,45.8
