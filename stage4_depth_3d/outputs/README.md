@@ -17,6 +17,8 @@ Each sub-folder belongs to one task. `.png` files are pictures, `.csv` files are
 | `4_6/sensitivity.png` | How the error changes when conditions get worse | Lower is better. Read with the success rate: a low error can just mean only easy cases succeeded |
 | `4_7/grid_*.png` | Safety maps from above | Green = free, red = blocked, orange = probably blocked, grey = unknown. Compare with the first map (answer key) |
 
+`lab/estimated_vs_true.png`: our lab photos. Each dot is one photo pair; on the dashed line means exactly right. `lab/calibrated/` has the same files using the camera calibration (the better result). See `reports/lab_test.md`.
+
 ## Tables
 
 | File | Content |

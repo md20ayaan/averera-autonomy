@@ -2,7 +2,7 @@
 
 ## Where we stand (27 Dec)
 
-We can take a left and right road picture and turn it into distances, a 3D model, car distances and boxes, and a map of free and blocked ground. All of this works on public data (KITTI). It has **not** yet been tried on our team's camera or real cones.
+We can take a left and right road picture and turn it into distances, a 3D model, car distances and boxes, and a map of free and blocked ground. All of this works on public data (KITTI). It has now been tried on our own lab photos ([lab test](lab_test.md): bottle and funnel distances within about 3% using Neer's camera calibration), but not with a fixed two-camera setup or real cones.
 
 | Task | State | Outcome |
 |---|---|---|
@@ -27,7 +27,7 @@ We can take a left and right road picture and turn it into distances, a 3D model
 | Cones by stereo (for now) | Best or close to best in simulation up to 35 m; to be rechecked on real cones |
 
 ## Why we have not gone further
-- **Our own camera and cones:** waiting for calibration and photos from Neer, and masks and cone detections from Parth.
+- **Our own camera and cones:** Neer's single-camera calibration is in use for the lab test. Still waiting for a fixed two-camera setup, and cone and road data from teammates.
 - **Moving-camera depth and ready-made 3D AI:** need extra downloads and have not been done.
 
 ## Details
