@@ -8,11 +8,12 @@ Depth from stereo and single-camera networks, 3D point clouds, object distances,
 | 4.2 | Learned stereo (RAFT-Stereo) and monocular depth (Depth Anything V2) | `src/run_4_2.py` | `reports/4_2.md` |
 | 4.3 | Metric point clouds in the vehicle frame, road-plane check | `src/run_4_3.py`, `src/view_cloud.py` | `reports/4_3.md` |
 | 4.4 | Range and 3D position of objects, with uncertainty | `src/run_4_4.py` | `reports/4_4.md` |
+| 4.5 | 3D boxes and heading from visible points (no 3D labels to score against) | `src/run_4_5.py` | `reports/4_5.md` |
 | 4.6 | 3D cone localization and track centreline (simulated cones only) | `src/run_4_6.py` | `reports/4_6.md` |
 | 4.7 | Local occupancy grid | `src/run_4_7.py` | `reports/4_7.md` |
 | - | Improvement pass | | `reports/5_improvements.md` |
 
-Not done yet: 4.2 motion-based triangulation, 4.5 3D boxes, and running 4.6 on real cone detections.
+Not done yet: 4.2 motion-based triangulation, a pretrained 3D detector for 4.5, and running 4.6 on real cone detections.
 
 ## Setup
 Python 3.13 on Windows was used. Datasets, weights and RAFT-Stereo are **not** in this repository.
@@ -32,6 +33,7 @@ python src/run_4_1.py
 python src/run_4_2.py
 python src/run_4_3.py
 python src/run_4_4.py
+python src/run_4_5.py
 python src/run_4_6.py
 python src/run_4_7.py
 ```

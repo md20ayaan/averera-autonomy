@@ -1,0 +1,3 @@
+method,objects,fitted_%,median_surface_diff_m,median_centre_diff_m,heading_reported_%,heading_compared,median_heading_diff_deg,heading_within_10deg_%,heading_over_45deg_%,median_length_m,median_width_m,median_height_m,mask_free_found_%,mask_free_boxes_per_frame
+SGBM,373,99.2,0.68,0.54,66.49,198,2.0,82.32,3.03,4.2,1.7,1.4,87.13,14.41
+RAFT-Stereo,373,100.0,0.86,0.64,63.81,201,2.0,86.57,3.48,4.2,1.7,1.41,56.3,10.12
