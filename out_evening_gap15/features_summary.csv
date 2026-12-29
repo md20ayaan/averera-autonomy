@@ -1,0 +1,3 @@
+method,keypoints_img1,keypoints_img2,matches_after_ratio_test,ransac_inliers,inlier_percent,detect_ms,match_ms
+SIFT,2000,2000,15,11,73.3,412,63
+ORB,2000,2000,10,7,70.0,199,52
