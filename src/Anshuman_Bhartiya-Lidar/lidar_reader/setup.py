@@ -22,5 +22,7 @@ setup(
         'scan_reader = lidar_reader.scan_reader:main',
         'fake_scan = lidar_reader.fake_scan:main',
         'plot_scan = lidar_reader.plot_scan:main',
+        'scan_filter = lidar_reader.scan_filter:main',
+        'make_map = lidar_reader.make_map:main',
     ]},
 )
