@@ -131,6 +131,44 @@ y = r * sin(angle_i)      left
 | 1.00 | | |
 | 2.00 | | |
 
+## Scan filter
+
+`scan_filter` reads `/scan` and publishes a cleaned `/scan_filtered`:
+
+1. **Range limit:** drops readings closer than `min_range` or beyond `max_range`.
+2. **Car body:** drops points inside the car's own outline. Off until you set it.
+3. **Speckles:** drops lone points with no neighbour at a similar distance.
+
+```bash
+ros2 run lidar_reader scan_filter
+ros2 run lidar_reader scan_reader --ros-args -p topic:=scan_filtered
+```
+
+| Parameter | Default | Meaning |
+|---|---|---|
+| `min_range`, `max_range` | 0.15, 12.0 | Trusted range (m) |
+| `body_front`, `body_back`, `body_left`, `body_right` | 0.0 | LiDAR to each car edge (m) |
+| `front_offset_deg` | 0.0 | Same value as for `scan_reader` |
+| `speckle_window` | 2 | Neighbours checked on each side |
+| `speckle_tolerance` | 0.05 | Similar = within 5 cm or 5% of the distance |
+
+Removed readings become `NaN`. `inf` still means "nothing detected".
+
+## Room map from a moving LiDAR
+
+Start the driver, then record 200 scans (about 30 s) while slowly moving the LiDAR:
+
+```bash
+ros2 launch lidar_reader a1_reader.launch.py
+ros2 run lidar_reader scan_reader --ros-args -p csv_path:=$HOME/lidar_data/walk.csv -p csv_scans:=200
+ros2 run lidar_reader make_map ~/lidar_data/walk.csv ~/lidar_data/map.png
+```
+
+There is no odometry here. Each scan is lined up with the map so far (point-to-line ICP).
+Keep the LiDAR level and move slowly. Points closer than 0.6 m are ignored, so the
+person holding it does not end up in the map (change with `--min-range`).
+Needs `python3-scipy`.
+
 ## Tests
 
 ```bash
@@ -146,3 +184,16 @@ Driver: [Slamtec/sllidar_ros2](https://github.com/Slamtec/sllidar_ros2)
 1080 beams per scan, 0.334 deg increment, about 6.5 Hz. Front offset not calibrated yet.
 
 ![Real room](results/room.png)
+
+## Real room map (hand-held)
+
+200 scans, 0 skipped, 216 deg of turning, 1.9 m of movement. Scan matching only, no odometry.
+
+![Room map](results/room_map.png)
+
+## Room occupancy grid (hand-held)
+
+300 scans, 0 skipped, 301 deg of turning, 1.6 m of movement, 3 cm cells.
+Scan matching only, no odometry. Not yet checked against a tape measure.
+
+![Room grid](results/room_grid.png)
