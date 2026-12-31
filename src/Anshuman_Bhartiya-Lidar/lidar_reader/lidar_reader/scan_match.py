@@ -73,10 +73,13 @@ def match(points, ref, guess):
 
 
 def build_map(scans, min_match=0.55):
-    """scans: list of (N, 2) arrays. Returns (map points, poses, skipped count)."""
+    """scans: list of (N, 2) arrays.
+
+    Returns (map points, poses, skipped count, scans that match the poses).
+    """
     pose = np.zeros(3)
     move = np.zeros(3)
-    poses, keyframes, skipped = [pose.copy()], [scans[0]], 0
+    poses, keyframes, used, skipped = [pose.copy()], [scans[0]], [scans[0]], 0
     ref = Reference(thin(scans[0], 0.02))
     last_key = pose.copy()
     for scan in scans[1:]:
@@ -92,9 +95,10 @@ def build_map(scans, min_match=0.55):
         move = np.array([*(new - pose)[:2], wrap(new[2] - pose[2])])
         pose = new
         poses.append(pose.copy())
+        used.append(scan)
         moved = np.hypot(*(pose - last_key)[:2])
         if moved > 0.10 or abs(wrap(pose[2] - last_key[2])) > math.radians(5):
             keyframes.append(transform(scan, pose))
             ref = Reference(thin(np.vstack(keyframes), 0.02))
             last_key = pose.copy()
-    return np.vstack(keyframes), np.array(poses), skipped
+    return np.vstack(keyframes), np.array(poses), skipped, used

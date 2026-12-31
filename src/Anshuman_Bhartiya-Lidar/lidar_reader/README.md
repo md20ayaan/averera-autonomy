@@ -190,3 +190,10 @@ Driver: [Slamtec/sllidar_ros2](https://github.com/Slamtec/sllidar_ros2)
 200 scans, 0 skipped, 216 deg of turning, 1.9 m of movement. Scan matching only, no odometry.
 
 ![Room map](results/room_map.png)
+
+## Room occupancy grid (hand-held)
+
+300 scans, 0 skipped, 301 deg of turning, 1.6 m of movement, 3 cm cells.
+Scan matching only, no odometry. Not yet checked against a tape measure.
+
+![Room grid](results/room_grid.png)

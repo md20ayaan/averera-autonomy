@@ -37,7 +37,7 @@ def test_recovers_hand_motion():
     k = np.linspace(0, 1, 200)
     truth = np.column_stack([0.8 * np.sin(math.pi * k), 0.5 * np.sin(2 * math.pi * k),
                              2 * math.pi * k])
-    points, poses, skipped = build_map([scan_from(p, rng) for p in truth])
-    assert skipped == 0
+    points, poses, skipped, used = build_map([scan_from(p, rng) for p in truth])
+    assert skipped == 0 and len(used) == len(poses)
     assert np.hypot(*(poses - truth)[:, :2].T).max() < 0.05
     assert max(abs(wrap(a)) for a in (poses - truth)[:, 2]) < math.radians(1.5)
